@@ -2,6 +2,7 @@
 
 https://github.com/Raision-seudun-koulutuskuntayhtyma
 
+VSCode-python
 WarehouseTools
 QtUIharjoituksia
 Varastonhallinta wiki
@@ -11,4 +12,4 @@ painonhallinta wiki
 
 Muista antaa suoritusoikeus paikallisten skriptien suorittamiseen!
 
-`Set-Executionpolicy -Executionpolicy RemoteSigned`
+`Set-ExecutionPolicy -ExecutionPolicy RemoteSigned`
