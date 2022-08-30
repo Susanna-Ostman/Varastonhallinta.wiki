@@ -1,4 +1,4 @@
-Welcome to the Varastonhallinta wiki!
+# Welcome to the Varastonhallinta wiki!
 
 https://github.com/Raision-seudun-koulutuskuntayhtyma
 
