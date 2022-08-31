@@ -18,3 +18,4 @@ Muista antaa suoritusoikeus paikallisten skriptien suorittamiseen!
 Asennushakemisto: `C:\Program FIles\PostgreSQL\14`
 Datahakemisto: `C:\Program FIles\PostgreSQL\14\data`
 Pääkäyttäjä: `postgres` salasana `Q2werty`
+Portti: `5432`
