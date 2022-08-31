@@ -15,3 +15,4 @@ Muista antaa suoritusoikeus paikallisten skriptien suorittamiseen!
 `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned`
 
 # PostgreSql [https://www.postgresql.org/](https://www.postgresql.org/)
+Asennushakemisto: `C:\Program FIles\PostgreSQL\14`
