@@ -22,6 +22,4 @@ Pääkäyttäjä: `postgres` salasana `Q2werty`
 TCP-porttinumero: `5432`  
 Maa-asetus: `Finnish-Finland`  
 
-https://github.com/Susanna-Ostman/Varastonhallinta/blob/main/pictures/postgresql-14.5-1-windows-x64_RVnB4ldcvn.png
-
 ![postgresql-14 5-1-windows-x64_RVnB4ldcvn](https://user-images.githubusercontent.com/111853950/187613057-cbd43059-7ecf-4100-be0e-47269d936993.png)
