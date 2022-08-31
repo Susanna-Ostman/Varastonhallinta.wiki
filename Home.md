@@ -20,5 +20,5 @@ Asennushakemisto: `C:\Program FIles\PostgreSQL\14`
 Datahakemisto: `C:\Program FIles\PostgreSQL\14\data`  
 Pääkäyttäjä: `postgres` salasana `Q2werty`  
 TCP-porttinumero: `5432`  
-Maa-asetus: `Finnish-Finland`
+Maa-asetus: `Finnish-Finland`  
 ![postgresql-14 5-1-windows-x64_RVnB4ldcvn](https://user-images.githubusercontent.com/111853950/187613057-cbd43059-7ecf-4100-be0e-47269d936993.png)
