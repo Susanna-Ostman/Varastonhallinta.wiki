@@ -25,6 +25,6 @@ Maa-asetus: `Finnish-Finland`
 
 ![postgresql-14 5-1-windows-x64_RVnB4ldcvn](https://user-images.githubusercontent.com/111853950/187613057-cbd43059-7ecf-4100-be0e-47269d936993.png)
 
-## Laajennukset
-* .net-tietokanta-ajuri `C:\Program Files (x86)\PostgreSQL\Npgsql`
-* PGAgent käyttäjänimi: `postgres` salasana: `Q2werty`
+## Laajennukset  
+* .net-tietokanta-ajuri `C:\Program Files (x86)\PostgreSQL\Npgsql`  
+* PGAgent windows-käyttäjätunnus: `postgres` salasana: `Q2werty`
