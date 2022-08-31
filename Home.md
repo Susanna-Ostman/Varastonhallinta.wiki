@@ -27,5 +27,8 @@ Maa-asetus: `Finnish-Finland`
 
 ## Laajennukset  
 * .net-tietokanta-ajuri `C:\Program Files (x86)\PostgreSQL\Npgsql`  
-* PGAgent windows-käyttäjätunnus: `postgres` salasana: `Q2werty`
-* PGBouncer-hakemisto: `C:\Program Files (x86)\PgBouncer`
+* PGAgent windows-käyttäjätunnus: `postgres` salasana: `Q2werty`  
+* PGBouncer-hakemisto: `C:\Program Files (x86)\PgBouncer` portti: `6432`  
+* pgJDBC: `C:\Program Files (x86)\PostgreSQL\pgJDBC`  
+* ODBC-ajuri: `C:\Program Files\PostgreSQL\psqlODBC`
+* apache-webpalvelin: `C:\Program Files (x86)\edb\pem\httpd` portti: `8080`
