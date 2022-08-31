@@ -17,3 +17,4 @@ Muista antaa suoritusoikeus paikallisten skriptien suorittamiseen!
 # PostgreSql [https://www.postgresql.org/](https://www.postgresql.org/)
 Asennushakemisto: `C:\Program FIles\PostgreSQL\14`
 Datahakemisto: `C:\Program FIles\PostgreSQL\14\data`
+Pääkäyttäjä: `postgres` salasana `Q2werty`
