@@ -28,3 +28,4 @@ Maa-asetus: `Finnish-Finland`
 ## Laajennukset  
 * .net-tietokanta-ajuri `C:\Program Files (x86)\PostgreSQL\Npgsql`  
 * PGAgent windows-käyttäjätunnus: `postgres` salasana: `Q2werty`
+* PGBouncer-hakemisto: `C:\Program Files (x86)\PgBouncer`
