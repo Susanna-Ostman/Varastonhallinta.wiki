@@ -31,4 +31,6 @@ Maa-asetus: `Finnish-Finland`
 * PGBouncer-hakemisto: `C:\Program Files (x86)\PgBouncer` portti: `6432`  
 * pgJDBC: `C:\Program Files (x86)\PostgreSQL\pgJDBC`  
 * ODBC-ajuri: `C:\Program Files\PostgreSQL\psqlODBC`
-* apache-webpalvelin: `C:\Program Files (x86)\edb\pem\httpd` portti: `8080`
+* apache-webpalvelin: `C:\Program Files (x86)\edb\pem\httpd` portti: `8080`  
+
+![postgis_3_2_pg14_OK4o9ytpWU](https://user-images.githubusercontent.com/111853950/187628603-d238f7d0-422b-4817-b3ba-b5187f96b9fb.png)
